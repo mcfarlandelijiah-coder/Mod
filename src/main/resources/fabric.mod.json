@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"donutinvest","version":"1.0.0","name":"Donut Invest","environment":"client",
+"entrypoints":{"client":["di.DonutInvest"]},
+"depends":{"fabricloader":">=0.19.5","minecraft":"~26.3","fabric-api":"*"}}
